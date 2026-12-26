@@ -3,7 +3,7 @@
 
 package:
   name: r-nanostringr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 04e47ba3b8b54747fea19b4ffb2b5a414ae52aa05c06721b94caf6e87f943dd9
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
